@@ -1,0 +1,1 @@
+# norway-hospital-wait-times
