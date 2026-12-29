@@ -1,0 +1,10 @@
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Source data: download from FHI, see data/README.md
+data/*.xlsx
+
+# System
+.DS_Store
